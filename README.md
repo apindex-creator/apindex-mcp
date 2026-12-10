@@ -100,9 +100,10 @@ See [examples/EXAMPLES.md](examples/EXAMPLES.md): free previews, job postings in
 
 ## Main datasets on Apify
 
-- [Job postings Spain / EU](https://apify.com/apindex/ofertas-empleo-espana-ue)
-- [Public tenders and contract awards](https://apify.com/apindex/public-tenders-contracts-api)
+- Job postings: [Spain / EU and all sources](https://apify.com/apindex/ofertas-empleo-espana-ue) · [Global ATS jobs](https://apify.com/apindex/global-ats-jobs-api) · [USA](https://apify.com/apindex/usa-jobs-api) · [UK](https://apify.com/apindex/uk-jobs-api) · [Spain](https://apify.com/apindex/spain-jobs-api) · [LatAm](https://apify.com/apindex/latam-jobs-api) · [Greenhouse](https://apify.com/apindex/greenhouse-jobs-api) · [Lever](https://apify.com/apindex/lever-jobs-api) · [Ashby](https://apify.com/apindex/ashby-jobs-api) · [JazzHR](https://apify.com/apindex/jazzhr-jobs-api) · [ATS job board scraper](https://apify.com/apindex/ats-job-board-scraper)
+- Public tenders and contract awards: [all sources](https://apify.com/apindex/public-tenders-contracts-api) · [EU TED](https://apify.com/apindex/eu-ted-tenders-api) · [EU TED live search](https://apify.com/apindex/ted-tenders-search) · [Spain](https://apify.com/apindex/spain-public-tenders-api) · [Catalonia (PSCP)](https://apify.com/apindex/catalonia-public-tenders-api) · [UK Find a Tender](https://apify.com/apindex/uk-find-a-tender-api) · [US federal awards](https://apify.com/apindex/us-federal-contract-awards-api) · [Australia AusTender](https://apify.com/apindex/australia-austender-contracts-api) · [Latin America (Brazil + Colombia)](https://apify.com/apindex/latin-america-public-tenders-api) · [Brazil PNCP](https://apify.com/apindex/brazil-pncp-licitacoes-api) · [Colombia SECOP II](https://apify.com/apindex/colombia-secop-contracts-api)
 - [Official economic calendar and rates](https://apify.com/apindex/official-economic-calendar-rates)
+- Company records: [LEI company search (GLEIF)](https://apify.com/apindex/lei-company-search) · [France company registry (BODACC + SIREN)](https://apify.com/apindex/france-company-registry-api) · [Norway company registry (Enhetsregisteret)](https://apify.com/apindex/norway-company-registry-api)
 - All Apindex actors: https://apify.com/apindex
 
 ## Other ways to get the data
