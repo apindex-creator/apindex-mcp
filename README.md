@@ -94,6 +94,10 @@ curl -X POST https://getapindex.com/mcp \
 
 Paid records are billed to your own Apify account. The first 10 records of every run are free. Without an Apify token, paid tools return an `access_required` message with the links to buy access.
 
+## Examples
+
+See [examples/EXAMPLES.md](examples/EXAMPLES.md): free previews, job postings in Madrid, public tenders published this week, and upcoming official economic releases.
+
 ## Main datasets on Apify
 
 - [Job postings Spain / EU](https://apify.com/apindex/ofertas-empleo-espana-ue)
